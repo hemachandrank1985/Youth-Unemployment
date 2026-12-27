@@ -1,0 +1,40 @@
+{
+ "read": "2026-12-26",
+ "updated": {
+  "youth": "2026-12-22",
+  "adult": "2026-12-22",
+  "fear": "2026-11-27",
+  "business": "2026-11-27"
+ },
+ "names": {
+  "AT": "Austria",
+  "BE": "Belgium",
+  "BG": "Bulgaria",
+  "CY": "Cyprus",
+  "CZ": "Czechia",
+  "DE": "Germany",
+  "DK": "Denmark",
+  "EE": "Estonia",
+  "EL": "Greece",
+  "ES": "Spain",
+  "FI": "Finland",
+  "FR": "France",
+  "HR": "Croatia",
+  "HU": "Hungary",
+  "IE": "Ireland",
+  "IT": "Italy",
+  "LT": "Lithuania",
+  "LU": "Luxembourg",
+  "LV": "Latvia",
+  "MK": "North Macedonia",
+  "MT": "Malta",
+  "NL": "Netherlands",
+  "PL": "Poland",
+  "PT": "Portugal",
+  "RO": "Romania",
+  "SE": "Sweden",
+  "SI": "Slovenia",
+  "SK": "Slovakia",
+  "TR": "Türkiye"
+ }
+}
